@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kantenwerk · Wachstumsbot</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="logo">KW</div>
+      <div><strong>Kantenwerk</strong><span>Wachstumsbot</span></div>
+    </div>
+
+    <section>
+      <h2>Firmenprofil <small id="profile-progress"></small></h2>
+      <div class="bar"><div id="profile-bar"></div></div>
+      <dl id="profile"></dl>
+    </section>
+
+    <section>
+      <h2>Roadmap <small id="task-count"></small></h2>
+      <ul id="tasks"></ul>
+    </section>
+
+    <section>
+      <h2>Notizen</h2>
+      <ul id="notes"></ul>
+    </section>
+  </aside>
+
+  <main>
+    <header>
+      <button id="toggle-sidebar" title="Seitenleiste">☰</button>
+      <h1>Dein Berater für Aufbau &amp; Expansion</h1>
+      <button id="reset" title="Neues Gespräch (Profil, Roadmap und Notizen bleiben)">Neues Gespräch</button>
+    </header>
+
+    <div id="chat">
+      <div id="welcome">
+        <h2>Lass uns Kantenwerk wachsen lassen.</h2>
+        <p>Ich lerne dein Business kennen, recherchiere Markt und Wettbewerb und baue mit dir eine Roadmap mit konkreten Schritten.</p>
+        <div class="chips">
+          <button>Lerne mein Business kennen</button>
+          <button>Erstelle einen 90-Tage-Wachstumsplan</button>
+          <button>Wie gewinne ich mehr Kunden?</button>
+          <button>Prüfe meine Preise und Margen</button>
+          <button>Analysiere meine Wettbewerber</button>
+          <button>Welche Förderprogramme passen zu mir?</button>
+          <button>Was steht diese Woche an?</button>
+        </div>
+      </div>
+    </div>
+
+    <form id="composer">
+      <textarea id="input" rows="1" placeholder="Schreib deine Frage … (Enter senden, Shift+Enter neue Zeile)"></textarea>
+      <button type="submit" id="send">Senden</button>
+    </form>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
